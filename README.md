@@ -80,7 +80,7 @@ run page: `vscpl1drv-peak-linux-x86_64`, `-linux-arm64`, `-linux-armhf`,
 
 ## Documentation
 
-The [docs](docs/README.md) folder (a docsify site): overview, configuration,
+Read it at <https://grodansparadis.github.io/vscpl1drv-peak/>. The [docs](docs/README.md) folder (a docsify site): overview, configuration,
 how the driver works, the CANAL API, building and testing. `man vscpl1drv-peak` after
 installing.
 
