@@ -91,3 +91,10 @@ MIT, see [LICENSE](LICENSE). Changes are listed in
 Technik GmbH; this driver is not made by PEAK-System.
 
 Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB.
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscpl1drv-peak.pdf](https://github.com/grodansparadis/vscpl1drv-peak/releases/download/docs-latest/vscpl1drv-peak.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).
