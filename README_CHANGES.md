@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- vscp library b77097bc: VSCP event dates read from JSON and XML were one month late, and the legacy JSON key `vscpObId` is read
 - Rebuilt from vscpl1drv-template on the PCAN-Basic API of PEAK-System
   (PCANBasic.dll, libpcanbasic.so, PCBUSB on macOS), loaded at run time.
   Windows, Linux and macOS, CMake and CI instead of the Visual Studio
