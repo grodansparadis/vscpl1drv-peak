@@ -8,6 +8,8 @@
 [![Windows](https://github.com/grodansparadis/vscpl1drv-peak/actions/workflows/build-windows.yml/badge.svg?branch=master)](https://github.com/grodansparadis/vscpl1drv-peak/actions/workflows/build-windows.yml?query=branch%3Amaster+is%3Asuccess)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
+**Documentation:** <https://grodansparadis.github.io/vscpl1drv-peak/>
+
 A VSCP Level I ([CANAL](https://grodansparadis.github.io/vscp-doc-canal))
 driver for the CAN interfaces of [PEAK-System](https://www.peak-system.com)
 (PCAN-USB, PCAN-USB FD, PCAN-USB Pro, PCAN-PCI, PCAN-PCIe, ...). The VSCP
