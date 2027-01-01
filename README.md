@@ -92,7 +92,7 @@ MIT, see [LICENSE](LICENSE). Changes are listed in
 [README_CHANGES.md](README_CHANGES.md). PCAN is a trademark of PEAK-System
 Technik GmbH; this driver is not made by PEAK-System.
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB.
 
 ## Manual as PDF
 
